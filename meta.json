@@ -1,0 +1,57 @@
+{
+ "id": "w129",
+ "repo": "kinuji-gire",
+ "repository": "https://github.com/boku-kai/kinuji-gire",
+ "title": "絹地切",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1179359",
+   "title": "複製本 (1932 年)",
+   "year": 1932,
+   "source": "https://dl.ndl.go.jp/pid/1179359",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1179359/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1179359/images/006.jpg",
+     "thumb": "ndl/1179359/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1179359/R0000006",
+     "width": 4120,
+     "height": 5168,
+     "rect": [
+      923,
+      1227,
+      1900,
+      2800
+     ]
+    },
+    {
+     "file": "ndl/1179359/images/007.jpg",
+     "thumb": "ndl/1179359/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1179359/R0000007",
+     "width": 4120,
+     "height": 5168,
+     "rect": [
+      766,
+      1227,
+      2398,
+      2816
+     ]
+    }
+   ]
+  }
+ ]
+}
